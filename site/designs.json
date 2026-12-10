@@ -23,8 +23,284 @@
     "a1 mini",
     "print in place alternative"
    ],
+   "category": "Printer upgrades",
    "date": "2026-12-10",
+   "stats": {},
    "image": "designs/large-sensory-spheres-7-snap-together-textures.jpg?v=6f7de41c"
+  },
+  {
+   "slug": "print-flat-butterfly",
+   "title": "Print Flat Butterfly",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/art/print-flat-butterfly",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Other",
+   "date": "2021-08-17",
+   "stats": {
+    "downloads": 36,
+    "likes": 1
+   },
+   "image": "designs/print-flat-butterfly.jpg?v=156ebf8b"
+  },
+  {
+   "slug": "32oz-tumbler-handle-with-name",
+   "title": "32Oz Tumbler Handle With Name",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/gadget/32oz-tumbler-handle-with-name",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Other",
+   "date": "2021-08-17",
+   "stats": {
+    "downloads": 2,
+    "likes": 2
+   },
+   "image": "designs/32oz-tumbler-handle-with-name.jpg?v=e9c849ad"
+  },
+  {
+   "slug": "desk-drawer-organizer",
+   "title": "Desk Drawer Organizer",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/home/desk-drawer-organizer",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Desk & office",
+   "date": "2021-08-10",
+   "stats": {
+    "downloads": 12,
+    "likes": 3
+   },
+   "image": "designs/desk-drawer-organizer.jpg?v=32fbd6ca"
+  },
+  {
+   "slug": "little-shelf-item-holder",
+   "title": "Little Shelf Item Holder",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/home/little-shelf-item-holder",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Home & garden",
+   "date": "2021-08-08",
+   "stats": {
+    "downloads": 19,
+    "likes": 2
+   },
+   "image": "designs/little-shelf-item-holder.jpg?v=816dbf79"
+  },
+  {
+   "slug": "remote-and-drink-holder",
+   "title": "Remote and Drink Holder",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/home/remote-and-drink-holder",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Other",
+   "date": "2021-08-08",
+   "stats": {},
+   "image": "designs/remote-and-drink-holder.jpg?v=18984a98"
+  },
+  {
+   "slug": "square-drive-belt-pulley",
+   "title": "Square Drive Belt Pulley",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/tool/square-drive-belt-pulley",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Other",
+   "date": "2021-08-08",
+   "stats": {
+    "downloads": 53
+   },
+   "image": "designs/square-drive-belt-pulley.jpg?v=2df05878"
+  },
+  {
+   "slug": "finger-grip-for-gear-bearing",
+   "title": "Finger grip for gear bearing",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/gadget/finger-grip-for-gear-bearing",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Other",
+   "date": "2021-08-08",
+   "stats": {
+    "downloads": 59,
+    "likes": 3
+   },
+   "image": "designs/finger-grip-for-gear-bearing.jpg?v=db9f9627"
+  },
+  {
+   "slug": "drive-safe-keychain",
+   "title": "Drive Safe Keychain",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/jewelry/drive-safe-keychain",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Other",
+   "date": "2021-08-08",
+   "stats": {
+    "downloads": 31,
+    "likes": 4
+   },
+   "image": "designs/drive-safe-keychain.jpg?v=a77443fb"
+  },
+  {
+   "slug": "loft-bed-model",
+   "title": "Loft Bed Model",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/home/loft-bed-model",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Other",
+   "date": "2021-08-08",
+   "stats": {
+    "downloads": 44,
+    "likes": 3
+   },
+   "image": "designs/loft-bed-model.jpg?v=3634fe00"
+  },
+  {
+   "slug": "custom-rocket-parts",
+   "title": "Custom Rocket Parts",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/various/custom-rocket-parts",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Other",
+   "date": "2021-08-08",
+   "stats": {
+    "downloads": 56,
+    "likes": 4
+   },
+   "image": "designs/custom-rocket-parts.jpg?v=19889db0"
+  },
+  {
+   "slug": "gear-with-hub",
+   "title": "Gear with hub",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/tool/gear-with-hub",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Other",
+   "date": "2021-08-08",
+   "stats": {
+    "downloads": 37,
+    "likes": 2
+   },
+   "image": "designs/gear-with-hub.jpg?v=d05a664e"
+  },
+  {
+   "slug": "various-diamond-art-tools",
+   "title": "Various Diamond Art Tools",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/tool/various-diamond-art-tools",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Art & decor",
+   "date": "2021-08-08",
+   "stats": {
+    "downloads": 26,
+    "likes": 7
+   },
+   "image": "designs/various-diamond-art-tools.jpg?v=01ad2a30"
+  },
+  {
+   "slug": "rgb-mini-lantern",
+   "title": "RGB mini lantern",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/home/rgb-mini-lantern",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Other",
+   "date": "2021-08-07",
+   "stats": {},
+   "image": "designs/rgb-mini-lantern.jpg?v=3c77b0af"
+  },
+  {
+   "slug": "twenty-one-pilots-animated-rgb-logo",
+   "title": "Twenty One Pilots Animated RGB Logo",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/gadget/twenty-one-pilots-animated-rgb-logo",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Other",
+   "date": "2021-08-07",
+   "stats": {
+    "likes": 4
+   },
+   "image": "designs/twenty-one-pilots-animated-rgb-logo.jpg?v=62c21848"
+  },
+  {
+   "slug": "avengers-animated-rgb-logo",
+   "title": "Avengers Animated RGB Logo",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/gadget/avengers-animated-rgb-logo",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Other",
+   "date": "2021-08-07",
+   "stats": {
+    "likes": 3
+   },
+   "image": "designs/avengers-animated-rgb-logo.jpg?v=310db380"
+  },
+  {
+   "slug": "desk-hook",
+   "title": "Desk Hook",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/home/desk-hook-collingeddes",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Desk & office",
+   "date": "2021-08-07",
+   "stats": {
+    "downloads": 6
+   },
+   "image": "designs/desk-hook.jpg?v=3a4c6d95"
+  },
+  {
+   "slug": "3d-printed-bracelets",
+   "title": "3D Printed Bracelets",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/jewelry/3d-printed-bracelets",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Other",
+   "date": "2021-08-07",
+   "stats": {
+    "downloads": 3
+   },
+   "image": "designs/3d-printed-bracelets.jpg?v=b957cfd5"
+  },
+  {
+   "slug": "heart-box",
+   "title": "Heart Box",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/fashion/heart-box-collingeddes",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Home & garden",
+   "date": "2021-08-07",
+   "stats": {
+    "downloads": 142,
+    "likes": 7
+   },
+   "image": "designs/heart-box.jpg?v=7ea20484"
+  },
+  {
+   "slug": "mini-glass-table",
+   "title": "Mini Glass Table",
+   "summary": "",
+   "url": "https://cults3d.com/en/3d-model/home/mini-glass-table",
+   "platform": "Cults3D",
+   "tags": [],
+   "category": "Other",
+   "date": "2021-08-07",
+   "stats": {
+    "likes": 1
+   },
+   "image": "designs/mini-glass-table.jpg?v=396b57af"
   }
- ]
+ ],
+ "collector": "https://food-rhode-tue-advice.trycloudflare.com/hit"
 }

@@ -87,9 +87,9 @@ body.personal .brand-only { display: none !important; }
 
 .grid {
   list-style: none; margin: 14px 0 0; padding: 0;
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
 }
-@media (max-width: 360px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 360px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .design a {
   display: block; text-decoration: none; color: inherit;
   border-radius: 12px; overflow: hidden; background: var(--bg);
@@ -103,6 +103,25 @@ body.personal .brand-only { display: none !important; }
   font-size: .8rem; line-height: 1.25; padding: 6px 8px 0; min-height: calc(2 * 1.25em + 6px);
 }
 .design .where { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: .7rem; color: var(--accent-2); padding: 2px 8px 8px; }
+.chips { display: flex; gap: 6px; overflow-x: auto; margin: 12px -2px 0; padding: 2px; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chip {
+  flex: none; border: 1px solid var(--line); background: var(--bg); color: var(--muted);
+  border-radius: 999px; padding: 6px 12px; font: inherit; font-size: .82rem; cursor: pointer;
+}
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #04170b; font-weight: 600; }
+.design { position: relative; min-width: 0; }
+.design.featured { grid-column: span 2; grid-row: span 2; }
+.design.featured .title { font-size: 1rem; -webkit-line-clamp: 2; }
+.design.featured a { height: 100%; display: flex; flex-direction: column; }
+.design.featured .title { flex: 1; }
+.badge {
+  position: absolute; top: 8px; left: 8px; z-index: 1;
+  background: var(--accent-2); color: #04170b; font-size: .68rem; font-weight: 800;
+  letter-spacing: .05em; padding: 3px 7px; border-radius: 6px; text-transform: uppercase;
+}
+.design .meta { display: flex; gap: 8px; padding: 2px 8px 8px; font-size: .7rem; color: var(--muted); white-space: nowrap; overflow: hidden; }
+.design .meta .where { padding: 0; color: var(--accent-2); overflow: hidden; text-overflow: ellipsis; }
 .design.hit a { border-color: var(--accent-2); box-shadow: 0 0 0 2px var(--accent-2); }
 .empty { color: var(--muted); text-align: center; margin: 18px 0 6px; }
 

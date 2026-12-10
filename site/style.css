@@ -122,5 +122,6 @@ body.personal .brand-only { display: none !important; }
 }
 
 .link img.dark { background: #00ae42; }
+.link img.bare { background: none; padding: 0; }
 
 footer { text-align: center; color: #5c5c63; font-size: .8rem; margin-top: 28px; }

@@ -1,16 +1,7 @@
-# hub
+# hub.geddesworks.com
 
-A new Flutter project.
+Plain static site in `site/`. Every push to `main` that touches `site/` publishes it to the `gh-pages` branch (GitHub Pages, custom domain in `site/CNAME`).
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- `site/designs.json` and `site/designs/*.jpg` are written by Maker Studio when a design goes live. Don't edit them by hand.
+- `site/extra-designs.json` is for designs added by hand.
+- Deep link to one design: `https://hub.geddesworks.com/#d/<slug>`. Open the list: `#files`. Personal version (headshot + LinkedIn): `#/c`.

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>GeddesWorks</title>
+  <meta name="description" content="GeddesWorks: 3D printable designs by Collin Geddes. Get the files for everything posted on Instagram.">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta property="og:title" content="GeddesWorks">
+  <meta property="og:description" content="3D printable designs. Get the files for every post.">
+  <meta property="og:image" content="https://hub.geddesworks.com/img/logo.png">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="avatars">
+        <img class="headshot personal-only" src="img/headshot.jpg" alt="Collin Geddes" width="72" height="72">
+        <img class="logo" src="img/logo.png" alt="GeddesWorks gear logo" width="80" height="78">
+      </div>
+      <h1><span class="personal-only">Collin Geddes</span><span class="brand-only">GeddesWorks</span></h1>
+      <p class="handle"><span class="personal-only">@GeddesWorks</span><span class="brand-only">Things I design and print</span></p>
+    </header>
+
+    <section class="files" id="files">
+      <button class="files-toggle" id="files-toggle" aria-expanded="false" aria-controls="files-panel">
+        <span class="files-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M12 2 3 7v10l9 5 9-5V7l-9-5Zm0 2.3 6.6 3.7L12 11.7 5.4 8 12 4.3ZM5 9.7l6 3.4v6.6l-6-3.4V9.7Zm8 10v-6.6l6-3.4v6.6l-6 3.4Z"/></svg>
+        </span>
+        <span class="files-text">
+          <strong>Get the 3D files</strong>
+          <small id="files-sub">Every design from my posts</small>
+        </span>
+        <span class="chev" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M7.4 8.6 12 13.2l4.6-4.6L18 10l-6 6-6-6z"/></svg>
+        </span>
+      </button>
+      <div class="files-panel" id="files-panel" hidden>
+        <label class="search">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5Zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9Z"/></svg>
+          <input id="search" type="search" placeholder="Search designs" autocomplete="off" enterkeyhint="search" aria-label="Search designs">
+        </label>
+        <ul class="grid" id="grid" aria-live="polite"></ul>
+        <p class="empty" id="empty" hidden>Nothing matches that. Try another word.</p>
+      </div>
+    </section>
+
+    <nav class="links" aria-label="Links">
+      <a class="link" href="https://www.geddesworks.com"><img src="img/logo.png" alt="">Home site</a>
+      <a class="link" href="https://www.geddesworks.com/maker"><img class="dark" src="img/makerworld.png" alt="">MakerWorld</a>
+      <a class="link" href="https://cults3d.com/en/users/GeddesWorks/3d-models"><img src="img/cults.png" alt="">Cults3D</a>
+      <a class="link" href="https://3dshop.geddesworks.com"><img src="img/printer.png" alt="">3D print shop</a>
+      <a class="link" href="https://geddesworks.etsy.com"><img src="img/etsy.png" alt="">Etsy</a>
+      <a class="link" href="https://www.youtube.com/channel/UCl6UJ-zSBmVH_TGAgRP-gbw"><img src="img/youtube.png" alt="">YouTube</a>
+      <a class="link personal-only" href="https://www.linkedin.com/in/collingeddes"><img src="img/linkedin.png" alt="">LinkedIn</a>
+      <a class="link" href="https://github.com/GeddesWorks"><img src="img/github.png" alt="">GitHub</a>
+    </nav>
+
+    <footer>&copy; <span id="year"></span> GeddesWorks</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

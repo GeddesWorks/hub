@@ -1,43 +1,29 @@
-name: workflow
-on: 
+name: deploy
+on:
   workflow_dispatch:
   push:
-   branches:
-     - master
-     - main
+    branches: [main]
+    paths: ["site/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
 jobs:
-  build:
+  deploy:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v1
-    - uses: actions/setup-java@v1
-      with:
-        java-version: '12.x'
-    - uses: subosito/flutter-action@v1
-      with:
-        flutter-version: '3.13.x' # you can use 1.12
-        channel: 'beta' # Currently you have to use beta channel for Flutter web.
-    - name: Upgrades flutter 
-      run: flutter upgrade --force
-      # working-directory: ./hub
-    - name: Enable Web
-      run: flutter config --enable-web
-      # working-directory: ./hub
-    - name: Install dependencies
-      run: flutter packages get
-      # working-directory: ./hub
-    - name: Build Web
-      run: flutter build web --web-renderer html # --base-href "/shop/"
-      # working-directory: ./hub
-    - name: Deploy
-      run: |
-        cd build/web
-        git init
-        git config user.name  "GeddesWorks"
-        git config user.email "collin.geddes@gmail.com"
-        git remote add secure-origin https://${{ secrets.ACCESS_TOKEN }}@github.com/GeddesWorks/hub.git
-        git checkout -b gh-pages
-        echo "hub.geddesworks.com" > CNAME
-        git add .
-        git commit -m "Updated docs"
-        git push --force secure-origin gh-pages
+      - uses: actions/checkout@v4
+      - name: Publish site/ to the gh-pages branch
+        run: |
+          cd site
+          rm -f designs/.keep
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Deploy ${GITHUB_SHA::7}"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages

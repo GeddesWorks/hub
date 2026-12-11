@@ -1,34 +1,6 @@
 {
  "designs": [
   {
-   "slug": "large-sensory-spheres-7-snap-together-textures",
-   "title": "Large Sensory Spheres - 7 Snap-Together Textures",
-   "summary": "",
-   "url": "https://makerworld.com/en/models/3771084-large-sensory-spheres-7-snap-together-textures",
-   "platform": "MakerWorld",
-   "tags": [
-    "sensory sphere",
-    "sensory spheres",
-    "sensory toy",
-    "fidget toy",
-    "fidget sphere",
-    "tactile toy",
-    "snap fit",
-    "kids toy",
-    "autism sensory",
-    "adhd fidget",
-    "textured sphere",
-    "silk pla",
-    "no supports",
-    "a1 mini",
-    "print in place alternative"
-   ],
-   "category": "Printer upgrades",
-   "date": "2026-12-10",
-   "stats": {},
-   "image": "designs/large-sensory-spheres-7-snap-together-textures.jpg?v=6f7de41c"
-  },
-  {
    "slug": "t-force-wheel-center-cap-for-toyota-tundra",
    "title": "T Force Wheel Center Cap for Toyota Tundra",
    "summary": "",
@@ -57,19 +29,172 @@
    "image": "designs/t-force-wheel-center-cap-for-toyota-tundra.jpg?v=6f9c2c44"
   },
   {
-   "slug": "print-flat-butterfly",
-   "title": "Print Flat Butterfly",
+   "slug": "modular-pen-and-marker-holder-adjustable-angle",
+   "title": "Modular Pen and Marker Holder, Adjustable Angle",
    "summary": "",
-   "url": "https://cults3d.com/en/3d-model/art/print-flat-butterfly",
-   "platform": "Cults3D",
+   "url": "https://makerworld.com/en/models/3785655-modular-pen-and-marker-holder-adjustable-angle",
+   "platform": "MakerWorld",
+   "tags": [],
+   "category": "Desk & office",
+   "date": "2026-12-10",
+   "stats": {},
+   "image": "designs/modular-pen-and-marker-holder-adjustable-angle.jpg?v=699a56c4"
+  },
+  {
+   "slug": "large-sensory-spheres-7-snap-together-textures",
+   "title": "Large Sensory Spheres - 7 Snap-Together Textures",
+   "summary": "",
+   "url": "https://makerworld.com/en/models/3771084-large-sensory-spheres-7-snap-together-textures",
+   "platform": "MakerWorld",
+   "tags": [
+    "sensory sphere",
+    "sensory spheres",
+    "sensory toy",
+    "fidget toy",
+    "fidget sphere",
+    "tactile toy",
+    "snap fit",
+    "kids toy",
+    "autism sensory",
+    "adhd fidget",
+    "textured sphere",
+    "silk pla",
+    "no supports",
+    "a1 mini",
+    "print in place alternative"
+   ],
+   "category": "Printer upgrades",
+   "date": "2026-12-08",
+   "stats": {},
+   "image": "designs/large-sensory-spheres-7-snap-together-textures.jpg?v=6f7de41c"
+  },
+  {
+   "slug": "metal-shelf-spool-holder",
+   "title": "Metal Shelf Spool Holder",
+   "summary": "",
+   "url": "https://makerworld.com/en/models/597163-metal-shelf-spool-holder",
+   "platform": "MakerWorld",
+   "tags": [],
+   "category": "Printer upgrades",
+   "date": "2024-08-20",
+   "stats": {
+    "downloads": 23,
+    "likes": 15,
+    "prints": 12
+   },
+   "image": "designs/metal-shelf-spool-holder.jpg?v=10d6b714"
+  },
+  {
+   "slug": "rocktopus",
+   "title": "ROCKtopus",
+   "summary": "",
+   "url": "https://makerworld.com/en/models/173693-rocktopus",
+   "platform": "MakerWorld",
    "tags": [],
    "category": "Other",
-   "date": "2021-08-17",
+   "date": "2024-02-06",
    "stats": {
-    "downloads": 36,
-    "likes": 1
+    "downloads": 87,
+    "likes": 50,
+    "prints": 51
    },
-   "image": "designs/print-flat-butterfly.jpg?v=156ebf8b"
+   "image": "designs/rocktopus.jpg?v=a2bff61a"
+  },
+  {
+   "slug": "sunlu-spool-adapter-for-ams-lite",
+   "title": "Sunlu spool adapter for AMS Lite",
+   "summary": "",
+   "url": "https://makerworld.com/en/models/173648-sunlu-spool-adapter-for-ams-lite",
+   "platform": "MakerWorld",
+   "tags": [],
+   "category": "Printer upgrades",
+   "date": "2024-02-06",
+   "stats": {
+    "downloads": 28,
+    "likes": 5,
+    "prints": 13
+   },
+   "image": "designs/sunlu-spool-adapter-for-ams-lite.jpg?v=38427208"
+  },
+  {
+   "slug": "print-flat-butterfly-2",
+   "title": "Print Flat Butterfly",
+   "summary": "",
+   "url": "https://makerworld.com/en/models/163742-print-flat-butterfly",
+   "platform": "MakerWorld",
+   "tags": [],
+   "category": "Other",
+   "date": "2024-01-30",
+   "stats": {
+    "downloads": 3,
+    "likes": 1,
+    "prints": 2
+   },
+   "image": "designs/print-flat-butterfly-2.jpg?v=0393c19d"
+  },
+  {
+   "slug": "minimalistic-drawer-organizer",
+   "title": "Minimalistic Drawer Organizer",
+   "summary": "",
+   "url": "https://makerworld.com/en/models/163707-minimalistic-drawer-organizer",
+   "platform": "MakerWorld",
+   "tags": [],
+   "category": "Desk & office",
+   "date": "2024-01-30",
+   "stats": {
+    "downloads": 6,
+    "likes": 6,
+    "prints": 3
+   },
+   "image": "designs/minimalistic-drawer-organizer.jpg?v=ce4a071f"
+  },
+  {
+   "slug": "adrenaline-serotonin-dopamine-live-laugh-love-sign",
+   "title": "Adrenaline Serotonin Dopamine (Live Laugh Love) Sign",
+   "summary": "",
+   "url": "https://makerworld.com/en/models/149146-adrenaline-serotonin-dopamine-live-laugh-love-sign",
+   "platform": "MakerWorld",
+   "tags": [],
+   "category": "Art & decor",
+   "date": "2024-01-20",
+   "stats": {
+    "downloads": 201,
+    "likes": 167,
+    "prints": 81
+   },
+   "image": "designs/adrenaline-serotonin-dopamine-live-laugh-love-sign.jpg?v=037b2954"
+  },
+  {
+   "slug": "letter-e-earring",
+   "title": "Letter E Earring",
+   "summary": "",
+   "url": "https://makerworld.com/en/models/138383-letter-e-earring",
+   "platform": "MakerWorld",
+   "tags": [],
+   "category": "Other",
+   "date": "2024-01-14",
+   "stats": {
+    "downloads": 27,
+    "likes": 10,
+    "prints": 12
+   },
+   "image": "designs/letter-e-earring.jpg?v=32c98326"
+  },
+  {
+   "slug": "geeetech-spool-adapter-for-ams-lite",
+   "title": "Geeetech spool adapter for AMS Lite",
+   "summary": "",
+   "url": "https://makerworld.com/en/models/136803-geeetech-spool-adapter-for-ams-lite",
+   "platform": "MakerWorld",
+   "tags": [],
+   "category": "Printer upgrades",
+   "date": "2024-01-13",
+   "stats": {
+    "downloads": 654,
+    "likes": 53,
+    "prints": 543
+   },
+   "image": "designs/geeetech-spool-adapter-for-ams-lite.jpg?v=9faa688a"
   },
   {
    "slug": "32oz-tumbler-handle-with-name",
@@ -167,7 +292,7 @@
    "category": "Other",
    "date": "2021-08-08",
    "stats": {
-    "downloads": 31,
+    "downloads": 32,
     "likes": 4
    },
    "image": "designs/drive-safe-keychain.jpg?v=a77443fb"

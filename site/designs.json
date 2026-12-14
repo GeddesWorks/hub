@@ -160,7 +160,7 @@
    "category": "Art & decor",
    "date": "2024-01-20",
    "stats": {
-    "downloads": 201,
+    "downloads": 202,
     "likes": 167,
     "prints": 81
    },
@@ -192,7 +192,7 @@
    "category": "Printer upgrades",
    "date": "2024-01-13",
    "stats": {
-    "downloads": 654,
+    "downloads": 655,
     "likes": 53,
     "prints": 543
    },
@@ -223,8 +223,8 @@
    "category": "Desk & office",
    "date": "2021-08-10",
    "stats": {
-    "downloads": 12,
-    "likes": 3
+    "downloads": 13,
+    "likes": 4
    },
    "image": "designs/desk-drawer-organizer.jpg?v=32fbd6ca"
   },

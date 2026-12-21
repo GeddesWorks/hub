@@ -25,7 +25,9 @@
    ],
    "category": "Vehicles",
    "date": "2026-12-10",
-   "stats": {},
+   "stats": {
+    "likes": 1
+   },
    "image": "designs/t-force-wheel-center-cap-for-toyota-tundra.jpg?v=6f9c2c44"
   },
   {
@@ -37,7 +39,9 @@
    "tags": [],
    "category": "Desk & office",
    "date": "2026-12-10",
-   "stats": {},
+   "stats": {
+    "likes": 1
+   },
    "image": "designs/modular-pen-and-marker-holder-adjustable-angle.jpg?v=699a56c4"
   },
   {
@@ -66,7 +70,8 @@
    "category": "Printer upgrades",
    "date": "2026-12-08",
    "stats": {
-    "downloads": 1
+    "downloads": 1,
+    "likes": 1
    },
    "image": "designs/large-sensory-spheres-7-snap-together-textures.jpg?v=6f7de41c"
   },
@@ -81,7 +86,7 @@
    "date": "2024-08-20",
    "stats": {
     "downloads": 23,
-    "likes": 15,
+    "likes": 16,
     "prints": 12
    },
    "image": "designs/metal-shelf-spool-holder.jpg?v=10d6b714"
@@ -97,7 +102,7 @@
    "date": "2024-02-06",
    "stats": {
     "downloads": 87,
-    "likes": 50,
+    "likes": 51,
     "prints": 51
    },
    "image": "designs/rocktopus.jpg?v=a2bff61a"
@@ -113,7 +118,7 @@
    "date": "2024-02-06",
    "stats": {
     "downloads": 28,
-    "likes": 5,
+    "likes": 6,
     "prints": 13
    },
    "image": "designs/sunlu-spool-adapter-for-ams-lite.jpg?v=38427208"
@@ -129,7 +134,7 @@
    "date": "2024-01-30",
    "stats": {
     "downloads": 4,
-    "likes": 1,
+    "likes": 2,
     "prints": 2
    },
    "image": "designs/print-flat-butterfly-2.jpg?v=0393c19d"
@@ -145,7 +150,7 @@
    "date": "2024-01-30",
    "stats": {
     "downloads": 6,
-    "likes": 6,
+    "likes": 7,
     "prints": 3
    },
    "image": "designs/minimalistic-drawer-organizer.jpg?v=ce4a071f"
@@ -177,7 +182,7 @@
    "date": "2024-01-14",
    "stats": {
     "downloads": 27,
-    "likes": 10,
+    "likes": 11,
     "prints": 12
    },
    "image": "designs/letter-e-earring.jpg?v=32c98326"
@@ -192,9 +197,9 @@
    "category": "Printer upgrades",
    "date": "2024-01-13",
    "stats": {
-    "downloads": 658,
-    "likes": 54,
-    "prints": 545
+    "downloads": 659,
+    "likes": 55,
+    "prints": 546
    },
    "image": "designs/geeetech-spool-adapter-for-ams-lite.jpg?v=9faa688a"
   },

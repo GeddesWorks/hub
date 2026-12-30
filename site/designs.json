@@ -149,7 +149,7 @@
    "category": "Desk & office",
    "date": "2024-01-30",
    "stats": {
-    "downloads": 6,
+    "downloads": 7,
     "likes": 7,
     "prints": 3
    },
@@ -165,7 +165,7 @@
    "category": "Art & decor",
    "date": "2024-01-20",
    "stats": {
-    "downloads": 205,
+    "downloads": 206,
     "likes": 172,
     "prints": 81
    },
@@ -197,9 +197,9 @@
    "category": "Printer upgrades",
    "date": "2024-01-13",
    "stats": {
-    "downloads": 670,
+    "downloads": 671,
     "likes": 55,
-    "prints": 555
+    "prints": 556
    },
    "image": "designs/geeetech-spool-adapter-for-ams-lite.jpg?v=9faa688a"
   },

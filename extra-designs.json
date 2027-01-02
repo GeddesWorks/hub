@@ -1,0 +1,4 @@
+{
+  "_how": "Designs added by hand (ones Maker Studio didn't publish). Same fields as designs.json: slug, title, url, platform, image (a file you add under site/img/extra/, or a full https link; not site/designs/, which Maker Studio owns), tags, date (YYYY-MM-DD). Maker Studio never touches this file.",
+  "designs": []
+}
